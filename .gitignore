@@ -1,0 +1,6 @@
+# Moteur et modeles d'IA (4 Go)
+/jarvis-pion/jarvis-pion/ia/
+*.exe
+*.wav
+/.superpowers/
+
